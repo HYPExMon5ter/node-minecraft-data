@@ -103,6 +103,18 @@ describe('supportFeature', () => {
     assert(mcData.blockMappings.length > 0)
   })
 
+  it('works on pc 26.4', function () {
+    const previous = require('minecraft-data')('26.3')
+    const mcData = require('minecraft-data')('26.4')
+    assert.strictEqual(mcData.version.version, 778)
+    assert.strictEqual(mcData.protocol.types.entityDeltaV2, 'native')
+    assert.strictEqual('hashedSeed' in mcData.loginPacket.worldState, false)
+    for (const feature of ['explosionKnockbackSeparatePacket', 'loginUsesX25519', 'playerActionHasCancelUseItem']) {
+      assert.strictEqual(previous.supportFeature(feature), false, feature)
+      assert.strictEqual(mcData.supportFeature(feature), true, feature)
+    }
+  })
+
   it('compares pc 1.7.10 correctly', function () {
     const mcData = require('minecraft-data')('1.7.10')
     assert.strictEqual(mcData.isNewerOrEqualTo('1.7.9'), true)
