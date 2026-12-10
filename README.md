@@ -16,7 +16,7 @@ A fork of [PrismarineJS/node-minecraft-data](https://github.com/PrismarineJS/nod
 It is not on npm. Each data revision is a built archive on the [releases page](https://github.com/HYPExMon5ter/node-minecraft-data/releases), and its notes give the SHA-256 and npm integrity:
 
 ```bash
-npm install https://github.com/HYPExMon5ter/node-minecraft-data/releases/download/java-26.4-data-2/minecraft-data-3.119.0.tgz
+npm install https://github.com/HYPExMon5ter/node-minecraft-data/releases/download/java-26.4-data-3/minecraft-data-3.119.0.tgz
 ```
 
 ## Features
