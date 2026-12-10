@@ -11,12 +11,12 @@ The objective of this module is to make easier to look for information in `minec
 
 ## About this fork
 
-A fork of [PrismarineJS/node-minecraft-data](https://github.com/PrismarineJS/node-minecraft-data) that packages [the minecraft-data fork](https://github.com/HYPExMon5ter/minecraft-data/tree/support/java-26.4) for [this Mineflayer fork](https://github.com/HYPExMon5ter/mineflayer). It adds Java 26.2, 26.3 and 26.4 (the npm release, 3.119.0, ended at 26.1 on 2026-12-10) and corrected block, item and packet data for older versions.
+A fork of [PrismarineJS/node-minecraft-data](https://github.com/PrismarineJS/node-minecraft-data) that packages [the minecraft-data fork](https://github.com/HYPExMon5ter/minecraft-data) for [this Mineflayer fork](https://github.com/HYPExMon5ter/mineflayer). It adds Java 26.2, 26.3 and 26.4 (the npm release, 3.119.0, ended at 26.1 on 2026-12-10) and corrected block, item and packet data for older versions.
 
 It is not on npm. Each data revision is a built archive on the [releases page](https://github.com/HYPExMon5ter/node-minecraft-data/releases), and its notes give the SHA-256 and npm integrity:
 
 ```bash
-npm install https://github.com/HYPExMon5ter/node-minecraft-data/releases/download/java-26.4-data-1/minecraft-data-3.117.0.tgz
+npm install https://github.com/HYPExMon5ter/node-minecraft-data/releases/download/java-26.4-data-2/minecraft-data-3.119.0.tgz
 ```
 
 ## Features
